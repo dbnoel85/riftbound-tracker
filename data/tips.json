@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-28",
  "items": [
   {
    "id": "t001",
@@ -305,6 +305,90 @@
    "body": "[Weaponmaster] units can equip one of your Equipment when played for a rune less — even moving it off another unit. Equipment-heavy decks should count Weaponmaster units as extra rune economy.",
    "cards": [],
    "src": "Keyword reminder text"
+  },
+  {
+   "id": "t033",
+   "date": "2026-11-29",
+   "kind": "combo",
+   "title": "Void Rush + Undertitan: a 5-might body for 2 net energy",
+   "body": "Undertitan says \"As I'm revealed from your deck, [Add] 2 energy\" — that's a replacement effect, so the 2 energy lands in your pool the moment Void Rush reveals it. Void Rush then lets you play one revealed card for 2 energy less, so Undertitan's 6 energy drops to 4, half of which the reveal already paid (you still pay any power cost). It enters and gives your other units +2 might this turn, and if you'd rather hold it, don't play it — unplayed cards are drawn, and you keep the 2 energy either way.",
+   "cards": [
+    "SFD-188",
+    "SFD-175"
+   ],
+   "src": "Card text + Core rules 369, 370.1.b.1"
+  },
+  {
+   "id": "t034",
+   "date": "2026-11-30",
+   "kind": "rune",
+   "title": "Platewyrm Egg turns Jayce into a mana engine",
+   "body": "Platewyrm Egg enters exhausted, so Empower it on a later turn (1 energy, exhaust); Empowered is a lasting state, so from then on exhausting it adds 2 energy. Jayce - Defender of Tomorrow can pay 1 energy and exhaust to ready a gear — ready the Egg and tap it again for +1 energy net. Once Jayce is Empowered he readies 2 gear for 1 energy, so two Empowered Eggs turn that 1 energy into 4.",
+   "cards": [
+    "VEN-075",
+    "VEN-149"
+   ],
+   "src": "Card text + Core rules 442.1, 827.1.c.1"
+  },
+  {
+   "id": "t035",
+   "date": "2026-12-01",
+   "kind": "cheat",
+   "title": "Noxus Hopeful for 2: lead with a cheap spell",
+   "body": "Noxus Hopeful's [Legion] makes it cost 2 energy less if you've played another card earlier this turn. Open with a 1-energy Hextech Ray (deal 3 to a unit at a battlefield) and the 4-might Hopeful follows for 2 — removal plus a 4-drop for 3 energy. Any one card you've played this turn turns on every Legion ability you have, so sequence the cheap card first.",
+   "cards": [
+    "OGN-012",
+    "OGN-009"
+   ],
+   "src": "Card text + Core rules 812.1.c, 812.2"
+  },
+  {
+   "id": "t036",
+   "date": "2026-12-02",
+   "kind": "deck",
+   "title": "Riven - The Exile makes Accelerate optional",
+   "body": "Riven - The Exile makes units you play to battlefields you control enter ready, and a battlefield you control is a normal place to play units. When you already hold a battlefield, play Reckless Innovator there and skip its Accelerate — that saves 1 energy and 1 Chaos power for the same ready unit. Only pay Accelerate when you're playing to base or don't control a battlefield.",
+   "cards": [
+    "RAD-149",
+    "RAD-105"
+   ],
+   "src": "Card text + Core rules 355.2.a"
+  },
+  {
+   "id": "t037",
+   "date": "2026-12-03",
+   "kind": "combo",
+   "title": "Karthus doubles Soaring Scout's ramp",
+   "body": "Karthus - Eternal makes your [Deathknell] effects trigger an additional time, so Soaring Scout's \"channel 1 rune exhausted\" becomes 2 runes when it dies. Cull the Weak makes each player kill one of their own units: you pick the 1-might Scout and ramp 2, while your opponent has to give up one of theirs. Both are Order, so they fit Mind/Order legends like LeBlanc - Deceiver and Viktor.",
+   "cards": [
+    "OGN-236",
+    "OGN-216",
+    "OGN-209"
+   ],
+   "src": "Card text + Core rules 808.1.c"
+  },
+  {
+   "id": "t038",
+   "date": "2026-12-04",
+   "kind": "rules",
+   "title": "A countered card still turns on Legion",
+   "body": "Legion checks whether you've played another card this turn, and the rules count a card as played once it's finalized — even if it's then countered. So if your opponent Defies your spell, your Legion cards like Noxus Hopeful still get their discount. The flip side: 'when you play' triggers on the countered card itself don't fire, because those wait for the card to resolve.",
+   "cards": [
+    "OGN-045",
+    "OGN-012"
+   ],
+   "src": "Core rules 420.4.a.1, 420.4.b, 812.1.c"
+  },
+  {
+   "id": "t039",
+   "date": "2026-12-05",
+   "kind": "cheat",
+   "title": "Glasc Mixologist replays a unit for free",
+   "body": "Glasc Mixologist has [Deathknell]: when it dies you may play a unit from your trash costing no more than 3 energy and 1 power, ignoring its cost. Get your early units trashed first (traded in combat or sacrificed), then let the 5-might Mixologist die in a fight it was going to lose — you get a free unit back right away. Check the power cost on the target before you count on it.",
+   "cards": [
+    "SFD-165"
+   ],
+   "src": "Card text + Core rules 808.1.c"
   }
  ]
 }
