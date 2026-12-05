@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-05",
  "items": [
   {
    "id": "t001",
@@ -389,6 +389,95 @@
     "SFD-165"
    ],
    "src": "Card text + Core rules 808.1.c"
+  },
+  {
+   "id": "t040",
+   "date": "2026-12-06",
+   "kind": "combo",
+   "title": "Blade of the Exile equips for free off Reckless Innovator",
+   "body": "Blade of the Exile's Equip cost is 1 power of any domain or exhausting a friendly unit. Exhaust Reckless Innovator to pay it and Innovator's 'when I become exhausted' ability triggers as you pay, so you attach +3 might and [Ganking] without spending a rune and also get a Gold gear token (it enters exhausted, so it's 1 power next turn) or pay Chaos to draw 1. A unit has to be ready to be exhausted as a cost, and Riven - The Exile makes an Innovator you play to a battlefield you control enter ready, so it can pay for the Blade the same turn.",
+   "cards": [
+    "RAD-150",
+    "RAD-105",
+    "RAD-149"
+   ],
+   "src": "Card text + Core rules 415.4, 818.1.c.1"
+  },
+  {
+   "id": "t041",
+   "date": "2026-12-07",
+   "kind": "rune",
+   "title": "Targon's Peak lets you hold up Defy on their turn",
+   "body": "Runes normally ready only in your own Awaken Phase, so every rune you tap on your turn stays tapped through your opponent's. Conquer Targon's Peak and 2 of your runes ready at the end of that turn, so you can spend everything in your main phase and still have 2 runes up for a Reaction like Defy while they play. It costs nothing, because your next Awaken Phase would have readied those runes anyway.",
+   "cards": [
+    "OGN-289",
+    "OGN-045"
+   ],
+   "src": "Card text + Core rules 315.1.b, 317.1.a"
+  },
+  {
+   "id": "t042",
+   "date": "2026-12-08",
+   "kind": "cheat",
+   "title": "Lillia - Bashful Bloom: Sprites make Sprites cheaper",
+   "body": "Lillia - Bashful Bloom's ability plays a ready 3-might Sprite for 4 energy, minus 1 for each friendly unit with [Temporary] when you use it. Play Sprite Fountain (2 energy) first and its Sprite drops the ability to 3, so 5 energy buys two ready 3-mights; after Sprite Burst (5 energy, two Sprites) it costs just 2. The Fountain is Temporary too, and when it dies at the start of your next Beginning Phase its Deathknell plays a fresh Sprite that arrived after the Temporary triggers, so it lives through that turn and keeps the discount going.",
+   "cards": [
+    "UNL-189",
+    "UNL-078",
+    "UNL-069"
+   ],
+   "src": "Card text + Core rules 816.1"
+  },
+  {
+   "id": "t043",
+   "date": "2026-12-09",
+   "kind": "combo",
+   "title": "Fizz - Trickster charges Kennen for Assault 2",
+   "body": "Kennen - Heart of the Tempest empowers whenever you play a card from anywhere other than your hand, and you can then disempower and exhaust him to give a unit [Assault 2] (+2 might while it attacks). Fizz - Trickster's 'when you play me' plays a spell of up to 3 energy from your trash, ignoring its energy cost (you still pay its power), so Fizz recasts a spell and charges Kennen in one card. Empowered is simply on or off, so a second off-hand play before you use the charge adds nothing; Lightning Rush cast for its Flow cost from the trash is the other easy way to turn him on.",
+   "cards": [
+    "VEN-155",
+    "SFD-140",
+    "VEN-156"
+   ],
+   "src": "Card text + Core rules 442.1.b, 829.1.b"
+  },
+  {
+   "id": "t044",
+   "date": "2026-12-10",
+   "kind": "rules",
+   "title": "Mighty is checked right now: Sacrifice your Ruined Rex",
+   "body": "A unit is Mighty while its current might is 5 or more, so this-turn buffs count and debuffs can take it away. Sacrifice is a 1-energy Order [Reaction] whose extra cost is killing a friendly Mighty unit, and Ruined Rex (6 might, Mind) is the ideal one; LeBlanc - Deceiver lists run both. Cast it when your opponent aims removal at Rex: Rex dies as you pay, their spell has nothing left to hit, and you draw 2, channel a rune and Rex's Deathknell deals 4 to an enemy unit.",
+   "cards": [
+    "UNL-173",
+    "UNL-067",
+    "UNL-199"
+   ],
+   "src": "Card text + Core rules 708, 710, 359.3.f.2.a"
+  },
+  {
+   "id": "t045",
+   "date": "2026-12-11",
+   "kind": "cheat",
+   "title": "Nasus - Curator refunds 2 runes on a 7-drop",
+   "body": "Nasus - Curator of the Sands lets you exhaust him to ready up to 2 runes whenever you play a unit, gear or activated ability costing 7 energy or more. Thousand-Tailed Watcher (7 energy, Mind) qualifies: tap your runes for it, the trigger readies 2 of them, and tapping those again means the 7-drop really cost you 5 energy. The refund arrives after the unit is played, so it can't pay for Watcher's own [Accelerate]; if nothing else needs it, leave the 2 runes ready for a Reaction on your opponent's turn.",
+   "cards": [
+    "VEN-145",
+    "OGN-116"
+   ],
+   "src": "Card text + Core rules 164.2.a, 416.3.b"
+  },
+  {
+   "id": "t046",
+   "date": "2026-12-12",
+   "kind": "deck",
+   "title": "Mordekaiser - Iron Revenant turns your trash into power",
+   "body": "Mordekaiser - Iron Revenant can banish a unit or gear from your trash and exhaust to add 1 power of any domain, spendable only on units or gear. That makes cheap Deathknell bodies like Honest Broker pay twice: it dies and leaves a Gold gear token, then later its card fuels Mordekaiser. The ability is a [Reaction], so you can make the power on your opponent's turn and [Ambush] Vi - Peacekeeper into a battlefield where you have units.",
+   "cards": [
+    "RAD-143",
+    "SFD-155",
+    "UNL-176"
+   ],
+   "src": "Card text + Core rules 168, 822.1.b"
   }
  ]
 }
