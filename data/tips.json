@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "items": [
   {
    "id": "t001",
@@ -478,6 +478,97 @@
     "UNL-176"
    ],
    "src": "Card text + Core rules 168, 822.1.b"
+  },
+  {
+   "id": "t047",
+   "date": "2026-12-13",
+   "kind": "rune",
+   "title": "Diana - Scorn of the Moon pays Diana - Lunari's showdown fee",
+   "body": "Diana - Scorn of the Moon can exhaust to add 1 energy that may only be spent during showdowns. Diana - Lunari asks for exactly 1 energy when a showdown begins at her battlefield, to Predict and maybe draw a spell, and that trigger happens inside the showdown, so the legend's energy can pay it. Because the legend's ability is a [Reaction] that adds resources, you can use it right as a cost has to be paid, on your turn or theirs, leaving your runes free for Gust or Stupefy in the same fight.",
+   "cards": [
+    "UNL-197",
+    "UNL-079",
+    "OGN-169"
+   ],
+   "src": "Card text + Core rules 308.1, 430.3, 466.2.b"
+  },
+  {
+   "id": "t048",
+   "date": "2026-12-14",
+   "kind": "combo",
+   "title": "Thrill of the Hunt replays a unit for Rengar - Pridestalker",
+   "body": "Thrill of the Hunt banishes a friendly unit, then you play it to any battlefield ignoring its cost. That counts as playing a unit, so Rengar - Pridestalker gives a unit +1 might this turn, and the unit's own play effect fires again, so Pit Rookie gets to buff another friendly unit a second time. Playing it to a battlefield with enemy units contests it and starts a combat, and because the unit comes back as a new object, it also dodges a removal spell that was aimed at it.",
+   "cards": [
+    "UNL-184",
+    "UNL-183",
+    "OGN-136"
+   ],
+   "src": "Card text + Core rules 124, 190.3.a.1, 323.8"
+  },
+  {
+   "id": "t049",
+   "date": "2026-12-15",
+   "kind": "cheat",
+   "title": "Azir - Emperor of the Sands: a 2-might body for 1 energy",
+   "body": "Once you've played an Equipment this turn, Azir - Emperor of the Sands can pay 1 energy and exhaust to play a 2 might Sand Soldier token to your base. Doran's Shield costs 1 energy, so 2 energy gets you a gear and a unit, where casting Guards! from hand costs 3 energy for one Sand Soldier. Azir gives your Sand Soldiers [Weaponmaster], and a token that's played still triggers its play effects, so the new Soldier can pick up the Shield as it enters (paying its Equip cost) and become a 3 might [Tank].",
+   "cards": [
+    "SFD-197",
+    "SFD-033",
+    "SFD-154"
+   ],
+   "src": "Card text + Core rules 187.3, 350.2, 821.1.c"
+  },
+  {
+   "id": "t050",
+   "date": "2026-12-16",
+   "kind": "rules",
+   "title": "Stunned units still soak damage",
+   "body": "Vex - Apathetic stuns any unit an opponent plays while she's at a battlefield, so an [Ambush] blocker like Rengar - Trophy Hunter lands stunned and can't move this turn. A stunned unit adds no might to combat damage, but it stays at the battlefield and still needs damage equal to its full might to die, so don't count it as gone when you assign damage. Stun ends in the end-of-turn cleanup.",
+   "cards": [
+    "UNL-150",
+    "UNL-120"
+   ],
+   "src": "Card text + Core rules 424.1.a.2, 424.1.b, 424.1.c"
+  },
+  {
+   "id": "t051",
+   "date": "2026-12-17",
+   "kind": "combo",
+   "title": "Gutter Guardian refunds its own hide for Evelynn",
+   "body": "Hiding Gutter Guardian costs 1 power of any domain, and on a later turn you play it from facedown ignoring its cost. As it's played, show off a [Hidden] card from your hand, like Evelynn - Entrancing, and it adds 1 power of any domain back, so the 3 might body cost you nothing net. With Evelynn - Agony's Embrace as your legend, flipping it on your own turn also draws 1 with no discard. A facedown card doesn't count as a card with Hidden for Show Off, and if you lose that battlefield the hidden card goes to your trash.",
+   "cards": [
+    "RAD-103",
+    "RAD-153",
+    "UNL-141"
+   ],
+   "src": "Card text + Core rules 811.1.b, 811.5.a, 832.1.c, 323.6.a"
+  },
+  {
+   "id": "t052",
+   "date": "2026-12-18",
+   "kind": "play",
+   "title": "Master Yi - Wuju Bladesman: defend with one unit per battlefield",
+   "body": "Master Yi - Wuju Bladesman gives +2 might to a friendly unit while it defends alone, and a unit is alone when no other friendly unit shares its location. Spread single cheap units across battlefields instead of stacking them: Lonely Poro defends as a 4 might unit and, if it still dies alone, draws you a card. Scuttle Crab defends at 2 might, and even when it falls its Deathknell reveals their hand and gains you 1 XP.",
+   "cards": [
+    "OGS-019",
+    "SFD-036",
+    "UNL-053"
+   ],
+   "src": "Card text + Core rules 740.2.a"
+  },
+  {
+   "id": "t053",
+   "date": "2026-12-19",
+   "kind": "deck",
+   "title": "Irelia - Blade Dancer turns one Discipline into +4 might",
+   "body": "Irelia - Blade Dancer triggers whenever you choose a friendly unit: exhaust her and pay 1 power of any domain to ready it. Irelia - Fervent gets +1 might this turn when you choose her and +1 more when you ready her, so a 2-energy Discipline on Fervent gives +2, +1, +1, draws a card and readies her to move again. A 1-energy Defiant Dance does the same with +2 instead, and when you conquer you can pay 1 energy to ready the legend for another round.",
+   "cards": [
+    "SFD-195",
+    "SFD-057",
+    "OGN-058",
+    "SFD-196"
+   ],
+   "src": "Card text + Core rules 355.5"
   }
  ]
 }
