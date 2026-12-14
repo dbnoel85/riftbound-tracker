@@ -33,7 +33,7 @@
 },
 "Deflect N": {
 "text": "Opponents must pay a rune of any color to choose me with a spell or ability.",
-"cards": 9
+"cards": 10
 },
 "Deploy": {
 "text": "Play this only to a battlefield. When an opponent holds here, kill this.",
@@ -49,7 +49,7 @@
 },
 "Ganking": {
 "text": "I can move from battlefield to battlefield.",
-"cards": 44
+"cards": 45
 },
 "Hidden": {
 "text": "Hide now for a rune of any color to react with later for 0 energy.",
