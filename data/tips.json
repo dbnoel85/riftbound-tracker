@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "t001",
@@ -569,6 +569,100 @@
     "SFD-196"
    ],
    "src": "Card text + Core rules 355.5"
+  },
+  {
+   "id": "t054",
+   "date": "2026-12-20",
+   "kind": "combo",
+   "title": "Showstopper into a free Call to Glory: +3 might for 1 energy",
+   "body": "Showstopper costs 1 energy: it buffs a friendly unit in your base (+1 might if it has no buff) and moves it to a battlefield. When the showdown opens there, play Call to Glory as a Reaction and spend that buff as its additional cost, which ignores the spell's cost entirely, so the unit gets +3 might for no energy or power. You trade a +1 buff for +3 this turn, but Sett - The Boss can only save a buffed unit, so hold the Call to Glory when you need that insurance.",
+   "cards": [
+    "OGN-269",
+    "OGN-270",
+    "OGN-207"
+   ],
+   "src": "Card text + Core rules 356.1.b.1, 702.2.b"
+  },
+  {
+   "id": "t055",
+   "date": "2026-12-21",
+   "kind": "rune",
+   "title": "Pyke at Ripper's Bay: bounce a unit, gain a rune",
+   "body": "Pyke - Bloodharbor Ripper's ability (1 energy, exhaust) returns a friendly unit at a battlefield to your hand and plays an exhausted Gold gear token. If that unit was at Ripper's Bay, the battlefield lets you pay 1 more energy to channel 1 rune exhausted, so 2 energy buys an extra permanent rune (while your rune deck has any left) plus a Gold token that adds a rune of any domain once it readies. Bounce a unit whose job is done, like Bilgewater Tracker, so replaying it fires its 'deal 1 to each of up to 2 units' again.",
+   "cards": [
+    "UNL-185",
+    "UNL-214",
+    "RAD-003"
+   ],
+   "src": "Card text + Core rules 187.5, 431.3"
+  },
+  {
+   "id": "t056",
+   "date": "2026-12-22",
+   "kind": "cheat",
+   "title": "Seraphine: Raucous Anthem for 5, and your units get back up",
+   "body": "Seraphine - Starry-Eyed Songstress lets you exhaust her and three friendly units as an additional cost to reduce a spell's cost by 2 energy. Raucous Anthem is the ideal target: it drops from 7 to 5 energy, and its 'Ready your units' readies the three units you just exhausted, so the extra cost gives up nothing. Concert Poster's 1-might Recruit tokens make easy fodder, and because the three units are exhausted at the same time, Seraphine - Inspiring can draw you a card as well.",
+   "cards": [
+    "RAD-151",
+    "RAD-134",
+    "RAD-116",
+    "RAD-065"
+   ],
+   "src": "Card text + Core rules 356.2.b.1, 356.4"
+  },
+  {
+   "id": "t057",
+   "date": "2026-12-23",
+   "kind": "rules",
+   "title": "Void Gate adds 1 to every hit, not every spell",
+   "body": "Void Gate gives spells and abilities affecting units there 1 Bonus Damage, and Bonus Damage is added to each target of each deal action separately. Hextech Ray deals 4 there, Falling Star's two 'deal 3' instances become 4 each, and Bellows Breath deals 2 to each of up to three units, then 2 more each if you pay its Repeat. That is why Kai'Sa - Daughter of the Void lists run Void Gate: cheap spells suddenly kill units twice as big.",
+   "cards": [
+    "OGN-296",
+    "OGN-009",
+    "OGN-029",
+    "SFD-080",
+    "OGN-247"
+   ],
+   "src": "Core rules 715.2, 715.4.a + Card text"
+  },
+  {
+   "id": "t058",
+   "date": "2026-12-24",
+   "kind": "combo",
+   "title": "Mel - Defiant Soul empowers Mel's legend and discounts Shock Blast",
+   "body": "Pay Mel - Defiant Soul's Empower cost by discarding a spell: she banishes an enemy unit at a battlefield with 3 might or less, and because you empowered something else, Mel - Soul's Reflection becomes Empowered too. You now control something Empowered, so Shock Blast costs 2 energy less and deals 4 for just 1 energy. Empowered is a lasting state, so you can disempower the legend for its -2 might and Defiant Soul still keeps every later Shock Blast cheap.",
+   "cards": [
+    "VEN-151",
+    "VEN-110",
+    "VEN-059"
+   ],
+   "src": "Card text + Core rules 442.1.a, 442.2"
+  },
+  {
+   "id": "t059",
+   "date": "2026-12-25",
+   "kind": "deck",
+   "title": "Ornn - Fire Below the Mountain re-equips Brutalizer every turn",
+   "body": "Equip is an activated gear ability, so the rune of any domain from exhausting Ornn - Fire Below the Mountain can pay it, even though it can't pay for units or spells. Brutalizer gives +1 might plus an extra +2 on the turn it's attached, so each turn spend Ornn's rune to move it onto whichever unit is about to attack for +3 without touching your own runes. Gear abilities can only be used in your Main Phase outside a showdown, so equip before you move in; the same rune can pay Guardian Angel's Equip when you need protection instead.",
+   "cards": [
+    "SFD-189",
+    "SFD-042",
+    "SFD-051"
+   ],
+   "src": "Card text + Core rules 818.1.c.2, 151.2"
+  },
+  {
+   "id": "t060",
+   "date": "2026-12-26",
+   "kind": "cheat",
+   "title": "Orianna - Lady of Clockwork: a 2-might body for 1 energy",
+   "body": "At the start of your Main Phase, Orianna - Lady of Clockwork can pay 1 energy to make a friendly gear a unit with Might equal to its Energy cost, so an idle Mask of Foresight becomes a 2-might unit. It is already on the board and ready, and a gear that is a unit can move to a battlefield, so it can go in alongside Orianna - Exquisite the same turn. It is still a gear, which satisfies Exquisite's 'friendly gear here' condition so her 4 might deals combat damage. Don't animate attached equipment: it detaches as it becomes a unit.",
+   "cards": [
+    "RAD-145",
+    "RAD-042",
+    "OGN-060"
+   ],
+   "src": "Card text + Core rules 152.2, 143.5.b"
   }
  ]
 }
