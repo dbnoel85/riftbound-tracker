@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "t001",
@@ -663,6 +663,99 @@
     "OGN-060"
    ],
    "src": "Card text + Core rules 152.2, 143.5.b"
+  },
+  {
+   "id": "t061",
+   "date": "2026-12-27",
+   "kind": "combo",
+   "title": "Detonate your own Treasure Trove: 3 cards and a rune for 1 energy",
+   "body": "Detonate (1 energy, Fury) kills a gear and that gear's controller draws 2, so aim it at your own Treasure Trove. Trove's 'when this leaves the board' trigger also fires as it dies, drawing 1 more and channeling 1 rune exhausted. That is 3 cards plus a permanent extra rune for 1 energy, versus 1 card and a rune from Trove's own Chaos-power kill ability. Both cards fit Ziggs - Hexplosives Expert (Fury/Chaos), and real Ziggs lists run 3 of each.",
+   "cards": [
+    "SFD-005",
+    "OGN-186",
+    "RAD-141"
+   ],
+   "src": "Card text + Core rules 431.1"
+  },
+  {
+   "id": "t062",
+   "date": "2026-12-28",
+   "kind": "cheat",
+   "title": "Jhin - Meticulous Killer for 1 Mind power after a 4-energy spell",
+   "body": "If you've spent 4 energy or more to play a spell this turn, Jhin - Meticulous Killer can be played for a single Mind power instead of his 4-energy cost. Cast Deadly Flourish or Curtain Call (4 energy each) first, then drop Jhin for one more rune, so the turn gets a removal spell plus a 4-might unit. The same spell can also be banished by Jhin - Virtuoso, whose legend ability checks the same 4-energy condition. A Consult the Past played from Hidden costs 0 energy, so it turns on neither.",
+   "cards": [
+    "UNL-089",
+    "UNL-073",
+    "UNL-182",
+    "UNL-181"
+   ],
+   "src": "Card text + Core rules 811.1.b"
+  },
+  {
+   "id": "t063",
+   "date": "2026-12-29",
+   "kind": "rune",
+   "title": "Seraphic Wyvern turns Volibear's ramp into 2 runes a trigger",
+   "body": "Seraphic Wyvern replaces every channel you do with that many runes plus 1 exhausted rune. With Wyvern on the board, each Mighty unit you play (5+ might, like Kadregrin the Infernal or Elder Dragon) lets you exhaust Volibear - Relentless Storm to channel 2 runes instead of 1, and your Channel Phase brings in 3 runes instead of 2. Your rune deck is only 12 cards and an empty one simply channels as many as it can, so the ramp is front-loaded: cash it in on your big Dragons.",
+   "cards": [
+    "RAD-092",
+    "OGN-249",
+    "OGN-038",
+    "UNL-118"
+   ],
+   "src": "Card text + Core rules 431.3, 431.4.a, 161.2.a"
+  },
+  {
+   "id": "t064",
+   "date": "2026-12-30",
+   "kind": "rules",
+   "title": "Lose the battlefield, lose your hidden card",
+   "body": "A facedown card can only stay at a battlefield you control. If you lose control, it is put in your trash during the next cleanup, and you also lose control of a battlefield you leave empty when no showdown or combat is happening there. So don't move every unit off a battlefield where you've hidden a card, and when an opponent attacks it, play your hidden Consult the Past or unit during that showdown, before they can conquer.",
+   "cards": [
+    "OGN-083",
+    "OGN-199"
+   ],
+   "src": "Core rules 107.3.c, 107.3.d, 323.5, 323.6.a"
+  },
+  {
+   "id": "t065",
+   "date": "2026-12-31",
+   "kind": "combo",
+   "title": "Teemo - Swift Scout re-hides Teemo - Strategist for 2 energy",
+   "body": "Teemo - Strategist reveals the top 5 cards of your Main Deck when he's played from Hidden and deals 1 to an enemy unit there for each Hidden card revealed. On your turn, pay 1 energy and exhaust Teemo - Swift Scout to return Strategist from the board to your hand, then use the legend's other ability to hide him again for 1 energy instead of 1 power. From the next turn (your opponent's included) he can be played from facedown for 0 to trigger the reveal again, so each loop costs 2 energy and no power. Pack the deck with Hidden cards so every reveal hits harder.",
+   "cards": [
+    "OGN-263",
+    "OGN-121"
+   ],
+   "src": "Card text + Core rules 811.1.b, 811.6"
+  },
+  {
+   "id": "t066",
+   "date": "2027-01-01",
+   "kind": "deck",
+   "title": "Darius - Hand of Noxus: Darius - Trifarian first, then a cheap second card",
+   "body": "Darius - Trifarian gets +2 might and readies when you play your second card in a turn, so play him first and follow up. Once he's played, Legion is on, so exhaust Darius - Hand of Noxus to add 1 energy, and Noxus Hopeful now costs 2 energy less. Hopeful as your second card readies Trifarian as a 7-might attacker the same turn, and the legend's energy pays for part of it. Trifarian Captain (2 energy) works as the second card too and digs for another cheap unit or gear.",
+   "cards": [
+    "OGN-027",
+    "OGN-253",
+    "OGN-012",
+    "RAD-129"
+   ],
+   "src": "Card text + Core rules 812.1.b.1"
+  },
+  {
+   "id": "t067",
+   "date": "2027-01-02",
+   "kind": "cheat",
+   "title": "Gentle Gemdragon refunds 2 runes for every Dragon after it",
+   "body": "Gentle Gemdragon readies up to 2 runes when you play it and again whenever you play another Dragon. The trigger comes after the unit is on the board, so exhaust your runes to pay, then the refund lets you tap 2 again: the 8-cost Gemdragon really costs 6, and with Gemdragon already out, Elder Dragon (12) costs 10. Seraphic Wyvern and Kadregrin the Infernal are Dragons too, so a Volibear - Relentless Storm list chains big bodies turn after turn.",
+   "cards": [
+    "UNL-104",
+    "UNL-118",
+    "RAD-092",
+    "OGN-038"
+   ],
+   "src": "Card text + Core rules 383.4.a.2, 164.2"
   }
  ]
 }
