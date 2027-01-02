@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "t001",
@@ -756,6 +756,100 @@
     "OGN-038"
    ],
    "src": "Card text + Core rules 383.4.a.2, 164.2"
+  },
+  {
+   "id": "t068",
+   "date": "2027-01-03",
+   "kind": "combo",
+   "title": "Sacrifice your Rift Herald: draw 2, a rune, and a free Elder Dragon",
+   "body": "Rift Herald has 7 might, so it's [Mighty] and can pay Sacrifice's additional cost of killing a friendly Mighty unit. Sacrifice draws 2 and channels a rune, and Herald's [Deathknell] plays a unit from your hand to your base ignoring its Energy cost, so the 12-energy Elder Dragon lands for 1 energy plus any Power cost. Elder Dragon's play effect deals 1 to up to one enemy unit at each location, and since any amount of your damage is enough to kill enemy units while it's out, those hits are kills. Sacrifice is a [Reaction], so save it for when they aim removal at Herald; all three cards sit in Fiora - Grand Duelist lists.",
+   "cards": [
+    "UNL-179",
+    "UNL-173",
+    "UNL-118"
+   ],
+   "src": "Card text + Core rules 808.1.c, 356.1.b.2"
+  },
+  {
+   "id": "t069",
+   "date": "2027-01-04",
+   "kind": "rune",
+   "title": "Life from Stone turns a dying Sprite into a permanent rune",
+   "body": "Life from Stone costs 1 energy plus exhausting a friendly unit, and it draws 1 and channels 1 rune exhausted. A Sprite token from Lillia - Bashful Bloom or Sprite Fountain enters ready but has [Temporary], so it dies at the start of your next Beginning Phase anyway. Exhaust a Sprite that has nothing left to do, for example at the end of your opponent's turn, and the rune you channel stays for the rest of the game. It readies in your Awaken Phase like every other rune, before the Sprite is killed and before you score.",
+   "cards": [
+    "RAD-029",
+    "UNL-189",
+    "UNL-078"
+   ],
+   "src": "Card text + Core rules 816.1.b, 315.1, 431.2"
+  },
+  {
+   "id": "t070",
+   "date": "2027-01-05",
+   "kind": "cheat",
+   "title": "Master Yi - Unstoppable drops from 12 energy to 6 as your XP climbs",
+   "body": "Master Yi - Unstoppable costs 2 energy and 1 Calm power less at Level 3, 4 and 2 less at Level 6, and 6 and 3 less at Level 11. The discounts replace each other rather than stack, so the 12-might Yi costs 10, then 8, then 6 energy, and the power reduction can't take his cost below 0. Level just means having that much XP right now, so Herald of Spring (+2 XP when played), Demacian Diplomat (+1) and Voracious Gromp ([Hunt 3]) get you there fast. With Master Yi - Wuju Master as your legend, Level 11 also makes your units enter ready, so that 6-energy Yi can move the turn he lands.",
+   "cards": [
+    "UNL-059",
+    "UNL-191",
+    "UNL-034",
+    "UNL-092",
+    "UNL-100"
+   ],
+   "src": "Card text + Core rules 824.1.b.1, 356.6"
+  },
+  {
+   "id": "t071",
+   "date": "2027-01-06",
+   "kind": "combo",
+   "title": "Riposte makes Fiora - Victorious Mighty while it counters their spell",
+   "body": "Riposte counters a spell and gives a friendly unit +might equal to that spell's Energy cost. Fiora - Victorious has 4 might, so countering any spell that costs 1 or more pushes her to 5+ and she becomes [Mighty], gaining [Deflect], [Ganking] and [Shield] for the turn. With Fiora - Grand Duelist as your legend, a unit becoming Mighty also lets you exhaust the legend to channel 1 rune exhausted. The best time is when they aim removal at Victorious: for 2 energy you stop the spell, get a bigger Fiora and ramp a rune.",
+   "cards": [
+    "SFD-206",
+    "OGN-232",
+    "SFD-205"
+   ],
+   "src": "Card text + Core rules 709"
+  },
+  {
+   "id": "t072",
+   "date": "2027-01-07",
+   "kind": "rules",
+   "title": "Hard Bargain with Repeat asks for 2 energy twice",
+   "body": "Paying Hard Bargain's [Repeat] cost of 2 energy makes its instruction run a second time when it resolves. That means the player has to pay 2 energy to keep their spell and then pay another 2, or it's countered anyway, so for 4 energy total you're taxing them 4. The second run can make new choices, so if two enemy spells are on the chain you can tax each one separately. Hold it for when your opponent has tapped down to 2 or 3 open runes.",
+   "cards": [
+    "SFD-136"
+   ],
+   "src": "Card text + Core rules 820.1.d, 820.2.a"
+  },
+  {
+   "id": "t073",
+   "date": "2027-01-08",
+   "kind": "deck",
+   "title": "Herald of Scales makes every Dragon in Jayce - Defender of Tomorrow 2 cheaper",
+   "body": "Herald of Scales reduces your Dragons' Energy costs by 2, to a minimum of 1. The Jayce - Defender of Tomorrow list runs three Dragons, so Cloud Drake drops from 6 to 4, and The Empyrean and Gentle Gemdragon drop from 8 to 6. Each Herald is a separate discount, so with two in play Cloud Drake costs 2. Play Herald first on turn 3 or 4, because it only helps with Dragons you play after it's on the board.",
+   "cards": [
+    "OGN-140",
+    "VEN-149",
+    "VEN-048",
+    "RAD-060",
+    "UNL-104"
+   ],
+   "src": "Card text + Core rules 356.4.a, 356.4.e"
+  },
+  {
+   "id": "t074",
+   "date": "2027-01-09",
+   "kind": "combo",
+   "title": "Jayce - Man of Progress kills Sprite Fountain for a free Vanguard Armory",
+   "body": "When you play Jayce - Man of Progress, you may kill a friendly gear, and then play a gear costing up to 7 energy from your hand this turn ignoring its Energy cost. Kill Sprite Fountain: it's [Temporary] and would die soon anyway, and its [Deathknell] plays another ready 3-might Sprite. Then play Vanguard Armory for 0 energy (you still pay any Power cost). Gear enter the board ready, so you can exhaust it right away for three 1-might Recruits; both cards are in Seraphine - Starry-Eyed Songstress lists.",
+   "cards": [
+    "SFD-084",
+    "UNL-078",
+    "SFD-168",
+    "RAD-151"
+   ],
+   "src": "Card text + Core rules 356.1.b.2, 359.2.d"
   }
  ]
 }
